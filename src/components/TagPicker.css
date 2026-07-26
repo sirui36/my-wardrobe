@@ -1,0 +1,16 @@
+.tag-picker {
+  margin-bottom: 24px;
+}
+
+.tag-picker-label {
+  font-size: 13px;
+  color: var(--text-secondary);
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+}
+
+.tag-picker-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
